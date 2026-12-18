@@ -286,6 +286,10 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-18.2
+- **For bug reports:** `GH3_NAN_LOG=1` logs the first invalid (NaN or infinite) bone, camera or other shader value
+  to gh3.log, to catch the band and camera breaking mid-song.
+
 ### 2026-12-18 (important)
 - **New: HeroHub updates itself.** It checks for a new release when it opens (you can switch that off, or check from
   Global settings → Launcher) and downloads only the files that changed.
