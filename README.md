@@ -286,6 +286,11 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-18.5
+- **Fixed: Guitar Hero III without Title Update 1** no longer asks for `default.xexp` (cancelling it quit the game).
+- HeroHub tells you when a title update doesn't match your disc's version, and the game says so plainly when your
+  `default.xex` is a different revision of the disc, instead of crashing.
+
 ### 2026-12-18.4
 - **Faster:** every game should hold 1440p at 60 fps on an RTX 3060-class card. Ultimate: GHWoR's effects need less
   than half the GPU time they did, Guitar Hero 5 no longer rebuilds a texture every frame, and Aerosmith, World Tour,
