@@ -286,6 +286,13 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-18.4
+- **Faster:** every game should hold 1440p at 60 fps on an RTX 3060-class card. Ultimate: GHWoR's effects need less
+  than half the GPU time they did, Guitar Hero 5 no longer rebuilds a texture every frame, and Aerosmith, World Tour,
+  Smash Hits and Van Halen no longer keep a CPU core busy waiting.
+- **New: Guitar Hero III without Title Update 1** (Settings → Game → Use Title Update 1, off): the disc's own
+  version, no `default.xexp` needed.
+
 ### 2026-12-18.3
 - **Fixed: Guitar Hero II's disc folder** is accepted as it comes, with `gen` (HeroHub looked for `data`), and
   still works if `gen` was renamed `data`.
