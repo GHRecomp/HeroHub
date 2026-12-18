@@ -286,6 +286,10 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-18.3
+- **Fixed: Guitar Hero II's disc folder** is accepted as it comes, with `gen` (HeroHub looked for `data`), and
+  still works if `gen` was renamed `data`.
+
 ### 2026-12-18.2
 - **For bug reports:** `GH3_NAN_LOG=1` logs the first invalid (NaN or infinite) bone, camera or other shader value
   to gh3.log, to catch the band and camera breaking mid-song.
