@@ -19,6 +19,24 @@ characters. **Ultimate: GHWoR is the heart of it.**
 
 ---
 
+> [!IMPORTANT]
+> ## ⚠️ IMPORTANT UPDATE: HeroHub 2026-12-18
+> **Everyone should download this one, especially for the updates and the Guitar Hero II fix.** It's the last time you
+> need to download HeroHub by hand.
+> - **🔄 Updates inside HeroHub:** from this version on, HeroHub tells you when a new release is out (**UPDATE
+>   AVAILABLE** at the top) and updates itself in one click, downloading only the files that changed instead of the
+>   whole thing. Your settings, saves, songs and characters stay as they are.
+> - **🎸 Guitar Hero II fixed:** the right half of the screen was blurred by the depth of field. It's sharp now.
+> - **💾 Portable mode:** keep everything (settings, saves, achievements, controls and downloaded songs) in a
+>   `UserData` folder next to HeroHub, so the whole folder can go from PC to PC on an external drive. Switch it on in
+>   Global settings → Launcher → **Portable**, or put an empty `portable.txt` next to `HeroHub.exe`. Paths to your
+>   discs and songs follow the folder, even when the drive letter changes.
+> - **⌨️ Choose the Guide and frame rate keys:** F1 (the Guide) and F3 (the frame rate) can be moved to another key,
+>   or switched off, in a game's Settings → **Keys**, for everyone who plays with their F keys.
+>
+> **[Download HeroHub 2026-12-18](../../releases/latest)**: unzip it over your old copy (or anywhere) and run
+> `HeroHub.exe`.
+
 > [!NOTE]
 > **This isn't here for any recognition, or internet fame or personal gain.** No names, no credits. Nobody behind this needs a pat on the back, and
 > nobody's asking for yours. It exists because these games deserve better than dying on 20-year-old hardware, and
@@ -231,6 +249,8 @@ Spotify only lets apps in development mode have five users, and the app's owner 
 - **TV mode:** run it from the couch with a controller or a guitar.
 - **Your songs, your way:** search, sort and group your custom songs, and convert Clone Hero songs in one click.
 - **A Guide** (F1 or the controller's Guide button) with your achievements, over any of the games.
+- **Updates itself:** a new release shows up as **UPDATE AVAILABLE**, and only the changed files are downloaded.
+- **Portable mode:** everything in a `UserData` folder beside HeroHub, for an external drive or a second PC.
 
 <p align="center">
   <img src="docs/launcher_tv_2.jpg" width="60%" alt="TV mode">
@@ -266,6 +286,16 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-18 (important)
+- **New: HeroHub updates itself.** It checks for a new release when it opens (you can switch that off, or check from
+  Global settings → Launcher) and downloads only the files that changed.
+- **New: portable mode** (Global settings → Launcher → Portable, or `portable.txt` next to `HeroHub.exe`). Everything
+  is kept in `UserData` beside HeroHub, and its saved paths follow the folder to another PC or drive letter.
+- **New: choose the Guide and frame rate keys** (Settings → Keys): F1 and F3 can move to another key or be
+  switched off.
+- **Fixed: Guitar Hero II's blurred right half of the screen.** Its depth of field read the wrong depth there.
+
+### 2026-12-17
 - **New: HeroHub.** The launcher has a new name and a new look: a tour to pick from, a stage for the game you
   choose, and a quick switch to the games you played last.
 - **New: seven more Guitar Hero games, in BETA:** Guitar Hero II, Aerosmith, World Tour, Smash Hits, Guitar Hero 5,
@@ -341,8 +371,8 @@ That's why the download is bigger than the games themselves need. `THIRD-PARTY.t
 
 ## 🚀 Getting started
 
-1. **Download** the latest release and unzip it anywhere.
-2. **Run `HeroHub.exe`.**
+1. **Download** the latest release and unzip it anywhere (an external drive too: see portable mode).
+2. **Run `HeroHub.exe`.** From now on it updates itself.
 3. **Choose a game and point it at your own extracted disc,** the folder with `default.xex`. The launcher checks it's
    the right game.
 4. *(Optional)* Add Title Update 1 for Guitar Hero III, your DLC folders, and the other Guitar Hero discs to get their
