@@ -298,6 +298,54 @@ are only on your PC: friends who join you online need the same venue installed.
 
 ---
 
+## 🏆 The Guide and achievements, in every game's own style
+
+Press **F1** (or the controller's Guide button) in any game and the Guide opens over it, drawn with that game's own
+menu art and fonts, read straight from your disc. Achievement popups match it. Nothing is redrawn or bundled: if it's
+in the Guide, it came from the game you're playing.
+
+<p align="center">
+  <img src="docs/guide_gh3.jpg" width="80%" alt="Guitar Hero III's Guide: an achievement popup, and the Achievements page with the unlocked ones first">
+</p>
+
+- **Unlocked first, newest at the top:** the Achievements page lists what you've unlocked, most recent first, then
+  the rest in the game's own order.
+- **Straight to what you just unlocked:** press the Guide while an achievement popup is on screen and it opens on the
+  Achievements page.
+- **Each game, its own look:**
+
+| Game | The Guide | The popups |
+|---|---|---|
+| Guitar Hero II | A lined setlist page, the game's marker capitals, a red pen box around the row you pick | A torn strip of that page |
+| Guitar Hero III | The menus' black plaque with the copper edge and the gothic capitals | The same plaque |
+| Guitar Hero: Aerosmith | The blue-edged slate with its lilac band | The copper plaque |
+| Guitar Hero World Tour | The stitched leather panel with its badge | The leather plate |
+| Guitar Hero: Metallica | The paper card under its black tape band, in its handwriting | The paper card |
+| Guitar Hero Smash Hits | The riveted steel panel | The rusty plate with its wings |
+| Guitar Hero: Van Halen | The aged parchment, in dark ink | The aged paper with its medallion |
+| Guitar Hero 5 | The winged frame and its comic-book halftone | The halftone bar with its lizard |
+| Band Hero | The neon panel | The neon bar and orb |
+| Ultimate: GHWoR | The gold band over the leather board | The gold plate and orb |
+
+<p align="center">
+  <img src="docs/guide_gh2.jpg" width="49%" alt="Guitar Hero II's Guide">
+  <img src="docs/guide_ghm.jpg" width="49%" alt="Guitar Hero: Metallica's Guide">
+</p>
+<p align="center">
+  <img src="docs/guide_ghvh.jpg" width="49%" alt="Guitar Hero: Van Halen's Guide">
+  <img src="docs/guide_ghwt.jpg" width="49%" alt="Guitar Hero World Tour's Guide">
+</p>
+<p align="center">
+  <img src="docs/guide_gh5.jpg" width="49%" alt="Guitar Hero 5's Guide">
+  <img src="docs/guide_bh.jpg" width="49%" alt="Band Hero's Guide">
+</p>
+<p align="center">
+  <img src="docs/guide_ghsh.jpg" width="49%" alt="Guitar Hero Smash Hits' Guide">
+  <img src="docs/guide_gha.jpg" width="49%" alt="Guitar Hero: Aerosmith's Guide">
+</p>
+
+---
+
 ## 🖥️ HeroHub, the launcher
 
 <p align="center">
@@ -349,6 +397,15 @@ Saves stay valid whether they're on or off.
 ---
 
 ## 🛠️ What's new in this release
+
+### 2026-12-19.2
+- **Every game's own Guide and achievement popups,** drawn from your disc's own menu art and fonts (see
+  [The Guide and achievements](#-the-guide-and-achievements-in-every-games-own-style)).
+- **Achievements: unlocked first,** newest at the top, and the Guide opens straight on them while a popup is showing.
+
+### 2026-12-19.1
+- **Discord community popup** in HeroHub (with "Don't show this again"), **TV mode** improvements (an Exit TV mode
+  button, clickable hints, real Xbox 360 button glyphs from your disc) and fixes for Intel Arc graphics cards.
 
 ### 2026-12-19
 - **New: disc images.** Next to **Browse…** on "Your copy of the game", **Disc image…** takes an Xbox 360 `.iso`
