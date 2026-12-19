@@ -200,6 +200,22 @@ Spotify only lets apps in development mode have five users, and the app's owner 
 - Play the game's own online modes with friends. Hosting sets up your router automatically (UPnP).
 - **Friends list and invites:** see who's online and what they're playing, then join or invite in one click.
 
+### 🎉 Party song list: guests queue songs from their phones (experimental)
+Having people round? HeroHub puts up a web page on your home network where guests see Warriors of Rock's songs and
+what's playing, and queue songs straight into the game from their phones.
+
+- **Party Play** plays the queue next, then carries on with its own picks. In **Quickplay+**, queued songs go into the
+  set you're picking.
+- A guest can queue a song at a difficulty for each part, and the game shows who requested what as it comes in.
+- Songs guests ask for that you don't have are downloaded and added to the game between songs, never mid-song.
+- Guests get their own profiles, and there's a recap of the night and a **TV view** to put up on a screen.
+- Off in online games, where the song list is the session's.
+
+**To turn it on:** with **Experimental features** on, pick **Ultimate: GHWoR** in HeroHub and switch on **Put up the
+party song list** on its Play page. Guests on the same Wi-Fi scan the QR code (or open the address shown). You manage
+requests and downloads from its admin page (`<address>/admin`, with the admin password from the same page). It's up
+while HeroHub is open.
+
 ### 🏟️ Custom venues (work in progress)
 
 <p align="center">
