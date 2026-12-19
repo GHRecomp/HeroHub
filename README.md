@@ -59,7 +59,7 @@ characters. **Ultimate: GHWoR is the heart of it.**
 
 > [!IMPORTANT]
 > **No game files are included.** You need your own copies of the games. The download is the launcher and the
-> ports only. Point the launcher at your own extracted discs and it does the rest.
+> ports only. Point the launcher at your own extracted discs, or their disc images (.iso), and it does the rest.
 
 <p align="center">
   <img src="docs/ghwor_gameplay_custom.jpg" width="100%" alt="Ultimate: GHWoR with custom characters">
@@ -70,7 +70,7 @@ characters. **Ultimate: GHWoR is the heart of it.**
 | Game | Status | Highlights |
 |---|---|---|
 | **Ultimate: GHWoR** | ✅ Playable | The song store, Spotify, custom songs, guest and custom characters, online |
-| Guitar Hero III: Legends of Rock | ✅ Playable | Title Update 1, achievements, up to 4K |
+| Guitar Hero III: Legends of Rock | ✅ Playable | Title Update, achievements, up to 4K |
 | Guitar Hero: Metallica | ✅ Playable | Career, Quickplay, Band, Music Studio, a PC microphone for vocals |
 | Guitar Hero II | 🧪 BETA | |
 | Guitar Hero: Aerosmith | 🧪 BETA | |
@@ -272,7 +272,7 @@ are only on your PC: friends who join you online need the same venue installed.
   <img src="docs/gh3_menu.jpg" width="80%" alt="Guitar Hero III">
 </p>
 
-- **Title Update 1,** applied in memory from your own update file. Your disc is never changed.
+- **The Title Update,** applied in memory from your own update file. Your disc is never changed.
 - **Up to 4K at a locked 60 fps,** with FXAA and texture filtering.
 - **Achievements,** with popups in the game's own style.
 - **Guitars:** wired, wireless and modern controllers, with live rebinding.
@@ -349,6 +349,13 @@ Saves stay valid whether they're on or off.
 ---
 
 ## 🛠️ What's new in this release
+
+### 2026-12-19
+- **New: disc images.** Next to **Browse…** on "Your copy of the game", **Disc image…** takes an Xbox 360 `.iso`
+  (a full disc dump or the game partition alone): HeroHub checks it's that game, extracts it into a folder beside it
+  with a progress bar, then starts the game. No extraction tool needed.
+- **Guitar Hero III's Title Update** can be chosen as the `TU_…` file Xbox Live gave it: HeroHub takes `default.xexp`
+  out of it. "Title Update 1" is now called just "Title Update".
 
 ### 2026-12-18.5
 - **Fixed: Guitar Hero III without Title Update 1** no longer asks for `default.xexp` (cancelling it quit the game).
@@ -462,9 +469,11 @@ That's why the download is bigger than the games themselves need. `THIRD-PARTY.t
 
 1. **Download** the latest release and unzip it anywhere (an external drive too: see portable mode).
 2. **Run `HeroHub.exe`.** From now on it updates itself.
-3. **Choose a game and point it at your own extracted disc,** the folder with `default.xex`. The launcher checks it's
-   the right game.
-4. *(Optional)* Add Title Update 1 for Guitar Hero III, your DLC folders, and the other Guitar Hero discs to get their
+3. **Choose a game and point it at your own extracted disc,** the folder with `default.xex`, or click **Disc image…**
+   and pick its `.iso`: HeroHub extracts it into a folder beside it, once, and starts the game. Either way it checks
+   it's the right game.
+4. *(Optional)* Add the Title Update for Guitar Hero III (its `default.xexp`, or the `TU_…` file as Xbox Live gave
+   it), your DLC folders, and the other Guitar Hero discs to get their
    guest rockers in Ultimate: GHWoR.
 5. **Press Play.**
 
