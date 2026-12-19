@@ -12,12 +12,18 @@ and beyond, a song store inside the game, Spotify integration, online play, and 
 characters. **Ultimate: GHWoR is the heart of it.**
 
 [![Download](https://img.shields.io/badge/Download-latest%20release-2ea44f?style=for-the-badge)](../../releases/latest)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/NB3ub45Tc)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows)](#requirements)
 [![Bring your own game](https://img.shields.io/badge/Game%20files-bring%20your%20own-orange?style=for-the-badge)](#-getting-started)
 
 </div>
 
 ---
+
+> [!TIP]
+> ## 💬 Join the HeroHub Discord
+> Looking for setup help, controller/drum configs, people to play online with, beta bug reports, or release pings?
+> **[Join the official Discord server](https://discord.gg/NB3ub45Tc)** to hang out with the community, share custom setups, and suggest new ideas.
 
 > [!IMPORTANT]
 > ## ⚠️ IMPORTANT UPDATE: HeroHub 2026-12-18
@@ -500,8 +506,7 @@ Open the launcher's Controls page. It has a live input test and lets you rebind 
 <details>
 <summary><b>How do I report a bug?</b></summary>
 
-Open an issue and attach `gh3.log` from the game's folder (the launcher's **Open the log** opens it). If the game
-crashed, also attach the `gh3.dmp` file next to it.
+Open an issue here or post in `#bug-reports` on the [Discord server](https://discord.gg/NB3ub45Tc), and attach `gh3.log` from the game's folder (the launcher's **Open the log** opens it). If the game crashed, also attach the `gh3.dmp` file next to it.
 </details>
 
 ## 🤝 Contributors
