@@ -211,10 +211,16 @@ what's playing, and queue songs straight into the game from their phones.
 - Guests get their own profiles, and there's a recap of the night and a **TV view** to put up on a screen.
 - Off in online games, where the song list is the session's.
 
-**To turn it on:** with **Experimental features** on, pick **Ultimate: GHWoR** in HeroHub and switch on **Put up the
-party song list** on its Play page. Guests on the same Wi-Fi scan the QR code (or open the address shown). You manage
-requests and downloads from its admin page (`<address>/admin`, with the admin password from the same page). It's up
-while HeroHub is open.
+**How to turn it on**
+1. In HeroHub, open **Global settings → Launcher** and make sure **Experimental features** is on.
+2. Pick **Ultimate: GHWoR** and go to its **Play** page.
+3. Under **Party song list**, switch on **Put up the party song list**. A QR code and the page's address appear.
+4. Guests on the same Wi-Fi scan the QR code with their phone camera (or type the address) and start queueing.
+5. Start the game and play **Party Play** (or Quickplay+): queued songs come up next.
+
+Keep HeroHub open while you play: the page is only up while it is. **Copy the address** and **TV view** are next to the
+QR code. You manage requests and downloads from the admin page (`<address>/admin`), signed in with the **Admin
+password** in the same section.
 
 ### 🏟️ Custom venues (work in progress)
 
