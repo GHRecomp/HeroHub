@@ -398,6 +398,10 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-19.3
+- **Ultimate: GHWoR's Music Store with online play off** said "Family Settings have blocked this profile from
+  downloading premium content". It opens now, online or not.
+
 ### 2026-12-19.2
 - **Every game's own Guide and achievement popups,** drawn from your disc's own menu art and fonts (see
   [The Guide and achievements](#-the-guide-and-achievements-in-every-games-own-style)).
