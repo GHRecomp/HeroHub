@@ -204,6 +204,16 @@ Spotify only lets apps in development mode have five users, and the app's owner 
 Having people round? HeroHub puts up a web page on your home network where guests see Warriors of Rock's songs and
 what's playing, and queue songs straight into the game from their phones.
 
+<p align="center">
+  <img src="docs/party_songs.jpg" width="24%" alt="The song list on a phone">
+  <img src="docs/party_song_card.jpg" width="24%" alt="Picking a song and a part">
+  <img src="docs/party_home.jpg" width="24%" alt="A queued song, up next">
+  <img src="docs/party_queue.jpg" width="24%" alt="The queue">
+</p>
+<p align="center">
+  <img src="docs/party_tv.jpg" width="80%" alt="The TV view, with a QR code for guests">
+</p>
+
 - **Party Play** plays the queue next, then carries on with its own picks. In **Quickplay+**, queued songs go into the
   set you're picking.
 - A guest can queue a song at a difficulty for each part, and the game shows who requested what as it comes in.
