@@ -200,6 +200,32 @@ Spotify only lets apps in development mode have five users, and the app's owner 
 - Play the game's own online modes with friends. Hosting sets up your router automatically (UPnP).
 - **Friends list and invites:** see who's online and what they're playing, then join or invite in one click.
 
+### 🏟️ Custom venues (work in progress)
+
+<p align="center">
+  <img src="docs/ghwor_custom_venue.jpg" width="100%" alt="The default band playing in a custom Kino der Toten venue">
+</p>
+
+Brand-new stages for Warriors of Rock, with their own crowd, lights and cameras. This is still being worked on and is
+part of the experimental features.
+
+- **Kino der Toten works.** The theatre above is a full custom venue, converted from a map made for another engine,
+  with its own zombie crowd and crowd sounds. It isn't public yet.
+- **GHWT:DE venues can be imported now.** Venues the community made for Guitar Hero World Tour: Definitive Edition
+  play in Warriors of Rock too. HeroHub's venue importer converts them, including their PC textures, which Warriors of
+  Rock can't read as they are.
+
+**How to import a GHWT:DE venue**
+1. Make sure **Experimental features** are on (Global settings → Launcher).
+2. Download a GHWT:DE venue mod and unzip it. You need the folder with `venue.ini` in it (as GHTools exports venues).
+3. In HeroHub, pick **Ultimate: GHWoR**, then **Settings → Other games' discs**.
+4. Under **Custom Venues**, click **Install a venue…** and choose that folder (or the venue's `.pak.xen`). HeroHub says
+   when it's installed.
+5. In the game, open **Choose Venue** in the band lobby: it's under **Custom Venues**.
+
+Installed venues are listed in the same place, each with a **Remove** button (close the game first). Custom venues
+are only on your PC: friends who join you online need the same venue installed.
+
 ---
 
 ## 🤘 Guitar Hero III: Legends of Rock
