@@ -366,11 +366,16 @@ Saves stay valid whether they're on or off.
 </details>
 
 ### Known issues
+- **Ultimate: GHWoR: the audio can drift out of sync with Full rate background on.** To play safe, keep
+  **Full rate background** off and **Frame rate** at **60** in its settings.
 - The BETA games are far less tested than the rest: expect bugs, and please report them.
 - Guitar Hero 5 and Band Hero can freeze when the PC is very busy.
 - Ultimate: GHWoR can, rarely, stay on its LOADING screen between songs (about 1 venue change in 35).
-- A crash was reported going into the store from the Quickplay+ song list and coming back. If it happens to you,
-  please report it with your log (see the FAQ).
+- A crash was reported going into the store from the Quickplay+ song list and coming back.
+
+**Hit one of these, or anything else? [Open an issue](https://github.com/GHRecomp/HeroHub/issues) and attach your
+`gh3.log`** (HeroHub's **Open the log** opens it), plus `gh3.dmp` if the game crashed. Reports without a log are
+much harder to fix.
 
 ## 📦 What's in the download
 
