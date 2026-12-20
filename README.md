@@ -398,6 +398,14 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-20.1
+- **Custom song `…` menu fixed (#22):** clicking the `…` button on an individual song in **My songs** now opens its
+  menu reliably (including **Remove from the song list…** and deleting its package). Both the source header `…` menu
+  and song `…` menu now align inside the window instead of clipping past the right edge, and **Escape** closes them.
+- **First-launch window responsiveness (#21):** HeroHub now keeps its window hidden while pumping events during
+  startup loading, so Windows won't mark the window "Not Responding" on first launch while Defender scans a fresh
+  extract.
+
 ### 2026-12-20
 - **First-boot launcher responsiveness:** fixed an issue where the main launcher could appear unclickable on first
   launch (requiring Alt+Enter or repeated clicking) when the welcome dialog overflowed or overlapped the Discord popup.
