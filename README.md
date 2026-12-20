@@ -398,6 +398,11 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-20.2
+- **Guitar presets in Controls (#3, #4):** added a **Guitar preset...** dropdown under **Controls** with 1-click
+  layouts for **Xbox 360 Guitar (X-Plorer / Les Paul / GH)** (fixing whammy & tilt out of the box) and **CRKD Guitar
+  (Xbox One mode)**.
+
 ### 2026-12-20.1
 - **Custom song `…` menu fixed (#22):** clicking the `…` button on an individual song in **My songs** now opens its
   menu reliably (including **Remove from the song list…** and deleting its package). Both the source header `…` menu
