@@ -8,7 +8,7 @@
 games in beta.**
 
 Native Windows ports built by static recompilation, with one launcher for all of them, HeroHub: up to 4K at 60 fps
-and beyond, a song store inside the game, Spotify integration, online play, and hundreds of guest and custom
+and beyond, a song store inside the game that reads your Spotify, Deezer, Last.fm and YouTube music, online play, and hundreds of guest and custom
 characters. **Ultimate: GHWoR is the heart of it.**
 
 [![Download](https://img.shields.io/badge/Download-latest%20release-2ea44f?style=for-the-badge)](../../releases/latest)
@@ -69,7 +69,7 @@ characters. **Ultimate: GHWoR is the heart of it.**
 
 | Game | Status | Highlights |
 |---|---|---|
-| **Ultimate: GHWoR** | ✅ Playable | The song store, Spotify, custom songs, guest and custom characters, online |
+| **Ultimate: GHWoR** | ✅ Playable | The song store, your own music (Spotify, Deezer, Last.fm, YouTube, song lists), custom songs, guest and custom characters, online |
 | Guitar Hero III: Legends of Rock | ✅ Playable | Title Update, achievements, up to 4K |
 | Guitar Hero: Metallica | ✅ Playable | Career, Quickplay, Band, Music Studio, a PC microphone for vocals |
 | Guitar Hero II | 🧪 BETA | |
@@ -128,7 +128,8 @@ style and played entirely with the guitar. No alt-tabbing, no browser, no copyin
 - **Previews play as you scroll,** just like the game's own song list, and the game goes quiet while you browse.
 
 **Download in bulk**
-- **Download all:** every charted song in one of your Spotify playlists, queued in one press.
+- **Download all:** every charted song in one of your playlists (Spotify, Deezer, Last.fm, YouTube or an imported
+  song list), queued in one press.
 - **A real download queue:** songs download and convert in the background while you keep browsing. Cancel, retry,
   or remove any of them.
 - **Everything is converted for you,** with lip sync, animations, cameras and lighting (see below), and ready the
@@ -174,6 +175,27 @@ style and played entirely with the guitar. No alt-tabbing, no browser, no copyin
 
 Spotify only lets apps in development mode have five users, and the app's owner needs Premium.
 </details>
+
+### 🎶 Deezer, Last.fm, YouTube and your own song lists
+Not on Spotify, or don't want to make a developer app? The store's **Browse** also has **Deezer**, **Last.fm**,
+**YouTube** and **Song lists**. Each works like the Spotify shelf: pick one of your lists (or All Songs), see every
+song in it that has a chart, and press Start for **Download all**. Set them up in HeroHub, in Warriors of Rock's
+**Settings → Game**; **Check them** there says what it found.
+
+- **Deezer:** paste a public playlist, album or profile link. A profile brings its favourite tracks and its public
+  playlists. No sign-in.
+- **Last.fm:** type your username for your loved tracks and your most played (all time, this year, this month).
+  Spotify, YouTube Music, Apple Music, Deezer and Tidal can all scrobble to Last.fm, so it covers whatever you listen
+  on.
+- **YouTube:** paste a YouTube or YouTube Music playlist link (it has `list=` in it). It has to be public or
+  unlisted: Liked videos and Liked music are private. The artist and song are read from each video's title.
+- **Song lists:** for any other app (Apple Music, Tidal, Amazon Music...). **Import a file** with "Artist - Title" on
+  each line, or a CSV from an exporter like Exportify, TuneMyMusic or Soundiiz, or **Paste a list**. It's in the
+  store's Song lists as soon as it's saved.
+
+> [!NOTE]
+> **Last.fm and YouTube need a free API key for now.** HeroHub says where to make one (last.fm/api for Last.fm, the
+> Google Cloud console's YouTube Data API v3 for YouTube) and has a box to paste it in. Your key stays on your PC.
 
 ### 🎸 Every custom song plays like an official one
 - **Clone Hero and Rock Band songs** (`.sng`, `notes.mid`, `.chart`, or whole `.zip`/`.7z`/`.rar` archives) become
@@ -362,6 +384,12 @@ in the Guide, it came from the game you're playing.
 - **Your songs, your way:** search, sort and group your custom songs, and convert Clone Hero songs in one click.
 - **A Guide** (F1 or the controller's Guide button) with your achievements, over any of the games.
 - **Updates itself:** a new release shows up as **UPDATE AVAILABLE**, and only the changed files are downloaded.
+  The round arrow at the top checks for one there and then.
+- **REPORT A BUG** at the top sends a bug straight to the team, with the game's log if you want. Your PC's name,
+  your user folder and player names are taken out first. **DISCORD** next to it opens our server.
+- **Checks your disc** when you set a game up, and tells you straight away if it's a revision that isn't supported.
+- **Desktop shortcuts:** each game's **Settings → SHORTCUT** puts a shortcut that starts it straight from your
+  Desktop.
 - **Portable mode:** everything in a `UserData` folder beside HeroHub, for an external drive or a second PC.
 
 <p align="center">
@@ -389,7 +417,7 @@ opens, or any time in Global settings → Launcher → Experimental features:
 - Other Guitar Hero games' venues in Ultimate: GHWoR
 - **Pro Drums**, 4-Lane Drums, the Rock Band kit and MIDI drums
 - **The party song list:** a web page where your guests queue songs from their phones
-- The store's Spotify shelf
+- The store's Spotify shelf (Deezer, Last.fm, YouTube and song lists are always on)
 - The Rock Band **Stage Kit** light show
 
 Saves stay valid whether they're on or off.
@@ -397,6 +425,19 @@ Saves stay valid whether they're on or off.
 ---
 
 ## 🛠️ What's new in this release
+
+### 2026-12-20.7
+- **Your own music in the Music Store:** **Deezer**, **Last.fm**, **YouTube** and imported **Song lists** next to
+  Spotify in the store's Browse ([above](#-deezer-lastfm-youtube-and-your-own-song-lists)).
+- **Fixed: Ultimate: GHWoR could crash between songs in a long session** (about 17 songs in a row, sooner with the
+  Metallica guest rockers on): two of the game's small memory pools ran out. They're now much bigger.
+
+### 2026-12-20.6
+- **REPORT A BUG** in HeroHub: pick the game, say what happened, and it goes straight to the team with the game's log.
+- **DISCORD** and **Check for updates** buttons at the top of HeroHub.
+- **Guitar Hero II Rev 1 discs now work:** HeroHub has a build for that revision and picks it by itself.
+- **Every game checks your disc's version at setup,** and says which version it is if it isn't supported. Guitar
+  Hero III still needs the original disc (0.0.0.2): its Rev 1 isn't supported yet.
 
 ### 2026-12-20.5
 - **Native Xbox One instrument support (GameInput v3):** compiled SDL3 with Microsoft's GameInput v3 API across
@@ -623,7 +664,8 @@ Open the launcher's Controls page. It has a live input test and lets you rebind 
 <details>
 <summary><b>How do I report a bug?</b></summary>
 
-Open an issue here or post in `#bug-reports` on the [Discord server](https://discord.gg/NB3ub45Tc), and attach `gh3.log` from the game's folder (the launcher's **Open the log** opens it). If the game crashed, also attach the `gh3.dmp` file next to it.
+The quickest way: **REPORT A BUG** at the top of HeroHub. Pick the game, say what happened and leave the log ticked.
+Or open an issue here or post in `#bug-reports` on the [Discord server](https://discord.gg/NB3ub45Tc), and attach `gh3.log` from the game's folder (the launcher's **Open the log** opens it). If the game crashed, also attach the `gh3.dmp` file next to it.
 </details>
 
 ## 🤝 Contributors
@@ -634,8 +676,8 @@ Open an issue here or post in `#bug-reports` on the [Discord server](https://dis
 ## ⚖️ Legal
 
 No game discs, assets or data files are included: the ports read everything from your own copies. Guitar Hero is
-a trademark of its respective owners, and this project isn't affiliated with or endorsed by them. Spotify is a
-trademark of Spotify AB. You must own the games you play.
+a trademark of its respective owners, and this project isn't affiliated with or endorsed by them. Spotify, Deezer,
+Last.fm and YouTube are trademarks of their owners. You must own the games you play.
 
 <div align="center">
 <sub>Made by fans, for fans. 🤘</sub>
