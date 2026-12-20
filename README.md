@@ -434,6 +434,15 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-20.9
+- **Fixed: whammy and tilt "always on"** in every game but Ultimate: GHWoR, on guitars whose bar doesn't rest at
+  zero. Each game's **Controls** has a new **WHAMMY AND TILT** panel: **Calibrate**, a **Dead zone** and a
+  **Sensitivity** for each, and **Use this whammy and tilt in every game**.
+- **Guitar Hero III Rev 1 discs now work** (`default.xex` 0.0.0.4): HeroHub has a build for it and picks it by itself.
+- **Pad mode for Guitar Hero II, III and Aerosmith:** a regular controller plays songs the game's own way (LT, LB,
+  RB, RT and A are the frets, no strum).
+- **World Tour:** band members vanishing for a split second when a new scene comes up now happens far less often.
+
 ### 2026-12-20.7
 - **Your own music in the Music Store:** **Deezer**, **Last.fm**, **YouTube** and imported **Song lists** next to
   Spotify in the store's Browse ([above](#-deezer-lastfm-youtube-and-your-own-song-lists)).
