@@ -398,6 +398,13 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-20.4
+- **1-click Desktop shortcuts:** each game's **Settings → SHORTCUT** now has a **Create shortcut** button that puts a
+  direct `.lnk` shortcut on your Desktop (`HeroHub.exe --play <id>`, with the game's own icon).
+- **PDP Riffmaster / Rock Band 4 Guitar preset:** added a 1-click preset and auto-detection banner in **Controls** for
+  Xbox PDP Riffmaster, PDP Jaguar, and Mad Catz RB4 guitars (works natively via SDL3 GameInput with whammy on `rightx`
+  and tilt on `rightshoulder` — no `RB4InstrumentMapper` needed).
+
 ### 2026-12-20.3
 - **Auto VSync for VRR displays (#5):** **Settings → VSync** now supports **Auto**, **On**, and **Off**. **Auto**
   turns VSync off automatically when variable refresh rate (G-Sync / FreeSync) is detected (via Windows Graphics VRR
