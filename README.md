@@ -398,6 +398,16 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-20
+- **First-boot launcher responsiveness:** fixed an issue where the main launcher could appear unclickable on first
+  launch (requiring Alt+Enter or repeated clicking) when the welcome dialog overflowed or overlapped the Discord popup.
+  Welcome and Discord popups now scroll cleanly on any window size and open one at a time.
+- **Quick Settings scrolling:** fixed the My Tour page snapping back to the top when scrolling down to Quick Settings
+  underneath the Play button.
+- **"Isn't installed next to the launcher" detection:** HeroHub now checks more folder layouts for the game's
+  executable (including `GH Recomp\games\...`, parent `games\...`, and flat layouts), tells you the exact path it
+  expected if a file is still missing, and adds a **Check again** button.
+
 ### 2026-12-19.3
 - **Ultimate: GHWoR's Music Store with online play off** said "Family Settings have blocked this profile from
   downloading premium content". It opens now, online or not.
