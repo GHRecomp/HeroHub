@@ -434,12 +434,10 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
-### 2026-12-21
-- **Fixed: Guitar Hero 5 dropping to 25–30 fps** during gameplay and menus. The middle strips of GH5's 1536×1536
-  render target were falling back to a CPU/GPU readback every frame; they now stay on the GPU so GH5 holds a steady
-  60 fps (and higher).
+### 2026-12-21.1
+- **Reverted** the Guitar Hero 5 render-target resolve change from `2026-12-21` (it wasn't needed).
 - **Clearer game log filenames:** each game now saves its log as `<game>_<version>_<date>_<time>.log` (for example
-  `gh5_2026-12-21_2026-12-21_09-45-00.log`), keeps the last 20 logs in a `logs` folder, and automatically opens or
+  `gh5_2026-12-21.1_2026-12-21_10-55-00.log`), keeps the last 20 logs in a `logs` folder, and automatically opens or
   attaches the latest log in **Open the log**, **Health**, and **Report a bug**.
 
 ### 2026-12-20.9
