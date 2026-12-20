@@ -398,6 +398,13 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-20.5
+- **Native Xbox One instrument support (GameInput v3):** compiled SDL3 with Microsoft's GameInput v3 API across
+  HeroHub and all 10 games. **PDP Riffmaster (Xbox)**, **PDP Jaguar**, **Mad Catz Rock Band 4 Stratocaster**,
+  **CRKD Stage Tour Guitar**, **Rock Band 4 Drum Kits**, and **Guitar Hero Live Guitar** now work natively on Windows
+  without `RB4InstrumentMapper` — pick **PDP Riffmaster / Rock Band 4 Guitar** in **Controls** for out-of-the-box
+  whammy and tilt.
+
 ### 2026-12-20.4
 - **1-click Desktop shortcuts:** each game's **Settings → SHORTCUT** now has a **Create shortcut** button that puts a
   direct `.lnk` shortcut on your Desktop (`HeroHub.exe --play <id>`, with the game's own icon).
