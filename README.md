@@ -398,6 +398,16 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-20.3
+- **Auto VSync for VRR displays (#5):** **Settings → VSync** now supports **Auto**, **On**, and **Off**. **Auto**
+  turns VSync off automatically when variable refresh rate (G-Sync / FreeSync) is detected (via Windows Graphics VRR
+  settings or live VBlank timing) and keeps VSync on otherwise; existing `settings.toml` files remain compatible.
+- **Smart controller hints in Controls:** HeroHub now offers a 1-click **Apply Xbox 360 preset** banner when an Xbox
+  360 guitar is connected on the default CRKD mapping, and a 1-click **Turn on Pad mode** prompt when a regular
+  controller is connected on Ultimate: GHWoR or Metallica.
+- **Intel Arc colour fix:** reverted the automatic shader-side texture swizzle on Intel GPUs (which inverted red and
+  blue on Arc B580); it remains available opt-in via `GH3_D3D12_SWIZZLE_IN_SHADER=1`.
+
 ### 2026-12-20.2
 - **Guitar presets in Controls (#3, #4):** added a **Guitar preset...** dropdown under **Controls** with 1-click
   layouts for **Xbox 360 Guitar (X-Plorer / Les Paul / GH)** (fixing whammy & tilt out of the box) and **CRKD Guitar
