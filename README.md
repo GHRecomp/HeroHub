@@ -426,6 +426,15 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-21.5
+- **Overhauled in-game Guide across all 10 games:**
+  - Smooth Xbox 360-style open/close and horizontal page-slide animations, real disc menu sounds, and instrument-aware button icons in the footer (adapts to Guitar, Drums, Controller, or Keyboard).
+  - Organized **Quick Settings** pages (**Graphics**, **Audio**, **Gameplay**, **HUD & Alerts**) that apply live on the fly and save automatically.
+  - Live **Controllers** customisation per player slot (change Instrument Type, switch Input Source, Disconnect/Reconnect, or Make Player 1).
+  - **Return to HeroHub** option on the main Guide page when launched from HeroHub.
+- **Warriors of Rock Quickplay+ Sort by Album:** groups songs by album (2+ song albums get their own heading, 1-song albums & untagged tracks group under **Singles / Other**), includes full album metadata for on-disc tracks and official DLC, supports **JUMP** directly to any album (and fixes JUMP on Recently Added & Pro Drums), and updates newly downloaded albums live without rebooting.
+- **Warriors of Rock Music Store & Quickplay+ polish:** infinite wrap-around scrolling in all store menus and lists, a **More from Album** option right in the Quickplay+ song action menu, and Pro Drums duration labels now only appear when a drummer is in the lobby.
+
 ### 2026-12-21.4
 - **Discord Rich Presence enabled:** shows **In HeroHub** or the Guitar Hero game you're playing on your Discord
   profile with its logo, elapsed timer, and clickable **Get HeroHub** and **Join Discord** buttons (can be turned off
