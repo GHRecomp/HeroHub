@@ -434,6 +434,11 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-21.4
+- **Discord Rich Presence enabled:** shows **In HeroHub** or the Guitar Hero game you're playing on your Discord
+  profile with its logo, elapsed timer, and clickable **Get HeroHub** and **Join Discord** buttons (can be turned off
+  any time in **Global settings → Launcher**).
+
 ### 2026-12-21.3
 - **Cleaner Settings layout:** Settings are now split into **Graphics**, **Audio**, **Gameplay**, **Files** (with your
   game files right at the top), and **Music Store** (Spotify, Deezer, Last.fm and YouTube on Warriors of Rock), with
