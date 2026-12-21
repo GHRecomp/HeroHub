@@ -434,6 +434,18 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-21.3
+- **Cleaner Settings layout:** Settings are now split into **Graphics**, **Audio**, **Gameplay**, **Files** (with your
+  game files right at the top), and **Music Store** (Spotify, Deezer, Last.fm and YouTube on Warriors of Rock), with
+  wrapped descriptions so text never overlaps toggle switches.
+- **Vulkan renderer option (vkd3d-proton 3.2 + DXVK 3.2.1):** available under **Settings → Graphics** (and auto-prompted
+  on Intel Arc GPUs for Warriors of Rock). Downloads the official ~5 MB Vulkan translation layers on demand and runs the
+  game through Vulkan instead of Direct3D 12 — useful on Intel Arc or as a fallback for D3D12 driver issues.
+- **Arcade Marquee (second screen):** in **Global settings → Launcher → ARCADE MARQUEE**, pick a secondary display for a
+  borderless, non-focus-stealing animated marquee banner (with optional custom image drop-in in `marquees\`).
+- **Fixed:** the **HeroHub is up to date** and **Report a bug** popups now resize cleanly instead of clipping their
+  bottom button.
+
 ### 2026-12-21.2
 - **Choose player 1 every time you press Play:** a screen asks you to press a button on the guitar, drums or
   controller you'll play with (or a key, or a MIDI pad), and that's player 1, whatever else is plugged in.
