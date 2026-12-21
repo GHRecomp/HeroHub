@@ -426,6 +426,14 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-21.7
+- **Guitar Hero II and Guitar Hero III Rev 1 discs work again:** 2026-12-21.6 left out the builds for those discs,
+  so a fresh download couldn't start them. They're back, and HeroHub's updater puts them in place.
+
+### 2026-12-21.6
+- **Guitar Hero II: adjustable Hyperspeed** (`0.50x`–`3.00x`; `1.45x` is the original cheat) in **Settings → Gameplay →
+  Hyperspeed** or the in-game Guide, and an **Unlock All** toggle for songs, venues, guitars, finishes and characters.
+
 ### 2026-12-21.5
 - **Overhauled in-game Guide across all 10 games:**
   - Smooth Xbox 360-style open/close and horizontal page-slide animations, real disc menu sounds, and instrument-aware button icons in the footer (adapts to Guitar, Drums, Controller, or Keyboard).
