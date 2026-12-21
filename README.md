@@ -434,6 +434,13 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-21.2
+- **Choose player 1 every time you press Play:** a screen asks you to press a button on the guitar, drums or
+  controller you'll play with (or a key, or a MIDI pad), and that's player 1, whatever else is plugged in.
+- **Pad mode for Guitar Hero 5 and Band Hero:** a regular controller plays songs with no strum (LT, LB, RB, RT and
+  A are the frets, B the open note, Back or the D-pad Star Power, either stick the whammy).
+- **Pad mode in Guitar Hero II, III and Aerosmith:** the left stick works as the whammy too.
+
 ### 2026-12-21.1
 - **Reverted** the Guitar Hero 5 render-target resolve change from `2026-12-21` (it wasn't needed).
 - **Clearer game log filenames:** each game now saves its log as `<game>_<version>_<date>_<time>.log` (for example
