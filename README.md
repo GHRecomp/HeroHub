@@ -283,6 +283,9 @@ part of the experimental features.
    when it's installed.
 5. In the game, open **Choose Venue** in the band lobby: it's under **Custom Venues**.
 
+Venues built for Warriors of Rock itself install the same way: unzip one and choose its folder. HeroHub sees that
+it's already in the game's format and installs it as it is.
+
 Installed venues are listed in the same place, each with a **Remove** button (close the game first). Custom venues
 are only on your PC: friends who join you online need the same venue installed.
 
@@ -426,6 +429,16 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-22.4
+- **Intel graphics fix:** Intel graphics cards, Arc and built-in, now use a new **DirectX 11** renderer by default, in
+  every game. It fixes the wrong colours and broken 3D scenes. There's nothing to set up.
+- **New Renderer setting** in **Settings → Graphics**: **Auto**, **DirectX 11** or **DirectX 12**. It replaces the
+  Vulkan option, and HeroHub removes the Vulkan files by itself.
+- **Sound but no picture:** graphics cards that can't run the DirectX 12 renderer now switch to DirectX 11. If neither
+  works, the game tells you instead of playing sound over nothing.
+- **Fixed: freezes of up to a second or so when your drive is slow.** The game waited for its log to be saved.
+- **Install a venue** (Warriors of Rock) now also takes venues built for Warriors of Rock itself, not only GHWT:DE ones.
+
 ### 2026-12-21.7
 - **Guitar Hero II and Guitar Hero III Rev 1 discs work again:** 2026-12-21.6 left out the builds for those discs,
   so a fresh download couldn't start them. They're back, and HeroHub's updater puts them in place.
@@ -452,7 +465,7 @@ Saves stay valid whether they're on or off.
 - **Cleaner Settings layout:** Settings are now split into **Graphics**, **Audio**, **Gameplay**, **Files** (with your
   game files right at the top), and **Music Store** (Spotify, Deezer, Last.fm and YouTube on Warriors of Rock), with
   wrapped descriptions so text never overlaps toggle switches.
-- **Vulkan renderer option (vkd3d-proton 3.2 + DXVK 3.2.1):** available under **Settings → Graphics** (and auto-prompted
+- *(Removed in 2026-12-22.4: the DirectX 11 renderer replaces it.)* **Vulkan renderer option (vkd3d-proton 3.2 + DXVK 3.2.1):** available under **Settings → Graphics** (and auto-prompted
   on Intel Arc GPUs for Warriors of Rock). Downloads the official ~5 MB Vulkan translation layers on demand and runs the
   game through Vulkan instead of Direct3D 12 — useful on Intel Arc or as a fallback for D3D12 driver issues.
 - **Arcade Marquee (second screen):** in **Global settings → Launcher → ARCADE MARQUEE**, pick a secondary display for a
@@ -684,7 +697,7 @@ That's why the download is bigger than the games themselves need. `THIRD-PARTY.t
 
 ### Requirements
 - Windows 10 or 11, 64-bit
-- A Direct3D 12 graphics card
+- A DirectX 12 graphics card, or a DirectX 11 one (HeroHub's games pick by themselves)
 - Your own copies of the games
 
 Everything else comes in the download, including everything the Character Importer runs on: Blender, its Python
