@@ -383,7 +383,7 @@ in the Guide, it came from the game you're playing.
 - **Set up each game in seconds:** point it at your disc and it checks it's the right one.
 - **Profiles:** everyone who plays gets their own saves, achievements and time played in every game. Songs, DLC and
   settings are shared.
-- **TV mode:** run it from the couch with a controller or a guitar.
+- **TV mode:** run it from the couch with a controller or a guitar. Press **Y** in it to make it the default.
 - **Your songs, your way:** search, sort and group your custom songs, and convert Clone Hero songs in one click.
 - **A Guide** (F1 or the controller's Guide button) with your achievements, over any of the games.
 - **Updates itself:** a new release shows up as **UPDATE AVAILABLE**, and only the changed files are downloaded.
@@ -428,6 +428,14 @@ Saves stay valid whether they're on or off.
 ---
 
 ## 🛠️ What's new in this release
+
+### 2026-12-22.5
+- **Fixed: HeroHub freezing on the Songs page** while it looked up your custom songs' artists online, and when deleting
+  a lot of songs (that now happens in the background).
+- **Fixed: HeroHub closing as it opens** when a song's folder had certain characters in its name, such as Japanese
+  titles or symbols like ♥.
+- **TV mode by default:** press **Y** in TV mode to turn it on or off, or use **Global settings → TV mode by default**.
+  A game started from TV mode always comes back to it. **Switch profile** there is now on **Start**.
 
 ### 2026-12-22.4
 - **Intel graphics fix:** Intel graphics cards, Arc and built-in, now use a new **DirectX 11** renderer by default, in
