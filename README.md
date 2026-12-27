@@ -429,6 +429,10 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-27.2
+- **Fixed:** the 2026-12-23.1 download was missing the Character Importer's tools (Blender and NXTools), the TV mode
+  backgrounds and `THIRD-PARTY.txt`. They're all back. The games haven't changed.
+
 ### 2026-12-22.5
 - **Fixed: HeroHub freezing on the Songs page** while it looked up your custom songs' artists online, and when deleting
   a lot of songs (that now happens in the background).
