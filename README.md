@@ -383,7 +383,7 @@ in the Guide, it came from the game you're playing.
 - **Set up each game in seconds:** point it at your disc and it checks it's the right one.
 - **Profiles:** everyone who plays gets their own saves, achievements and time played in every game. Songs, DLC and
   settings are shared.
-- **TV mode:** run it from the couch with a controller or a guitar. Press **Y** in it to make it the default.
+- **TV mode:** run it from the couch with a controller or a guitar. Turn on **Open in TV mode** in its Settings to make it the default.
 - **Your songs, your way:** search, sort and group your custom songs, and convert Clone Hero songs in one click.
 - **A Guide** (F1 or the controller's Guide button) with your achievements, over any of the games.
 - **Updates itself:** a new release shows up as **UPDATE AVAILABLE**, and only the changed files are downloaded.
@@ -428,6 +428,15 @@ Saves stay valid whether they're on or off.
 ---
 
 ## 🛠️ What's new in this release
+
+### 2026-12-28.1
+- **The F2 key can be changed or turned off:** **Global settings → Guitar setup key**. Turn it off to use F2 as a fret.
+- **Fixed: Warriors of Rock not starting from TV mode** until you left it, with experimental features on.
+- **New look for TV mode**, with the bands on stage behind the games and prompts for a guitar, Xbox, PlayStation or keyboard.
+- **Pro Drums:** a kit whose pads and cymbals share buttons (Rock Band, Stage Tour) should now have them told apart by
+  itself. If yours still doesn't, send a bug report from HeroHub after hitting each piece: the log shows what the kit sends.
+- **Fixed:** converting a song in Warriors of Rock no longer waits on a slow artist lookup.
+- Crash logs say more, to help find what's behind them.
 
 ### 2026-12-27.2
 - **Fixed:** the 2026-12-23.1 download was missing the Character Importer's tools (Blender and NXTools), the TV mode
