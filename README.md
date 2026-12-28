@@ -429,6 +429,13 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-28.3
+
+- **Windows Defender:** Defender was flagging 28.2's HeroHub.exe as "Bearfoos.A!ml". We believe that's a false alarm (the "ml" is a machine learning guess, not a known virus). HeroHub.exe is rebuilt in this version, and Defender finds nothing in it in our scans. If Defender removed yours, download the full zip.
+- **Videos on the desktop view:** each band plays on stage behind the picked game, as in TV mode. Global settings, Launcher, Video backgrounds turns them off.
+- **New pictures:** every game has its own artwork behind it, with matching tiles and clearer logos, on the desktop and in TV mode.
+- **TV mode's options are in two:** the blue button has the picked game's options and achievements, and Start (O on a keyboard) has HeroHub's, for every game. Who's playing is on orange.
+
 ### 2026-12-28.2
 - **TV mode:** the bands behind the games now cut from shot to shot, in a new order every time.
 - **Lock TV mode** (**Global settings → Launcher**, or TV mode's Settings): hold the back button to leave, so nobody
