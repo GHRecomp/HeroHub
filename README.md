@@ -429,6 +429,26 @@ Saves stay valid whether they're on or off.
 
 ## 🛠️ What's new in this release
 
+### 2026-12-28.2
+- **TV mode:** the bands behind the games now cut from shot to shot, in a new order every time.
+- **Lock TV mode** (**Global settings → Launcher**, or TV mode's Settings): hold the back button to leave, so nobody
+  drops out of it by accident.
+- **Pad mode for World Tour, Smash Hits and Van Halen:** a regular controller plays songs with no strum. Every game has
+  it now.
+- **Buttons for each player:** **Controls → Buttons for** gives a player their own mapping. Everyone else keeps the
+  shared one.
+- **Two players on one keyboard:** set both players to Keyboard in **Controls** and the second gets their own keys
+  (`Z X C V B`, and `I`/`K` to strum), which you can change.
+- **Rock Band 3 songs** (`rb3con` packages) can be imported. Ones with encrypted audio can't be.
+- **Fixed: games freezing now and then as they start.** It was in code every game shares; Smash Hits and Metallica
+  showed it.
+- **Fixed: being asked to sign in over and over** when your controller wasn't player 1.
+- **Fixed: the Controls page** running past its edges, and buttons overlapping in a small window.
+- **Playing with friends is simpler:** one code, whether they're in the same house or not, and plainer words.
+- **Xbox One and Series guitars** (Riffmaster and others): **Controls** now says when Windows is missing the driver they
+  need, with a button to install it.
+- The games' text says "PC" and "online" in place of "Xbox 360" and "Xbox LIVE".
+
 ### 2026-12-28.1
 - **The F2 key can be changed or turned off:** **Global settings → Guitar setup key**. Turn it off to use F2 as a fret.
 - **Fixed: Warriors of Rock not starting from TV mode** until you left it, with experimental features on.
